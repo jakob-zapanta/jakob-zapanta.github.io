@@ -3,15 +3,15 @@ const ninja = document.querySelector('ninja-keys');
 
 // add the home and posts menu items
 ninja.data = [{
-    id: "nav-about",
-    title: "About",
+    id: "nav-about-me",
+    title: "About Me",
     section: "Navigation",
     handler: () => {
       window.location.href = "/";
     },
   },{id: "nav-projects",
           title: "Projects",
-          description: "Engineering, astrophysics, and 3D printing projects",
+          description: "This are my main engineering and computing projects from the past couple of years.",
           section: "Navigation",
           handler: () => {
             window.location.href = "/projects/";
@@ -45,11 +45,16 @@ ninja.data = [{
           description: "and other artsy prints",
           section: "Projects",handler: () => {
               window.location.href = "/projects/decorative_prints/";
-            },},{id: "projects-candle-holder",
-          title: 'Candle Holder',
-          description: "it&#39;s not a dog, but...",
+            },},{id: "projects-fenics-sz",
+          title: 'FEniCS-SZ',
+          description: "A python computing internship at Carnegie Science",
           section: "Projects",handler: () => {
-              window.location.href = "/projects/functional_prints/";
+              window.location.href = "/projects/fenics-sz/";
+            },},{id: "projects-m-a-t-e-r-i-a-l-s",
+          title: 'M.A.T.E.R.I.A.L.S',
+          description: "(short for Metal And Textile Exoskeletal Reinforcement Incorporating Aluminum &amp; Leather Sheets)",
+          section: "Projects",handler: () => {
+              window.location.href = "/projects/materials_and_manufacturing%20copy/";
             },},{id: "projects-m-a-t-e-r-i-a-l-s",
           title: 'M.A.T.E.R.I.A.L.S',
           description: "(short for Metal And Textile Exoskeletal Reinforcement Incorporating Aluminum &amp; Leather Sheets)",
