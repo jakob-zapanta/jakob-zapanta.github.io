@@ -3,7 +3,7 @@ layout: page
 title: 3D Printing my Dawg
 description: and other artsy prints
 img: assets/img/3DPrints/lex_print_closeup.jpg
-importance: 1
+importance: 10
 category: others
 images:
   compare: true

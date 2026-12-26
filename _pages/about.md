@@ -1,6 +1,6 @@
 ---
 layout: about
-title: About
+title: About Me
 permalink: /
 # subtitle: <a href='#'>Affiliations</a>. Address. Contacts. Motto. Etc.
 
@@ -24,7 +24,7 @@ latest_posts:
   limit: 3 # leave blank to include all the blog posts
 ---
 
-Hello hello! My name is Jakob, and I am a sophomore mechanical engineering student at Tufts University. 
+Hello hello! My name is Jakob, and I am a junior year mechanical engineering student at Tufts University. 
 
 I love to design and build cool projects, and I'm interested in the intersection between science & engineering and the social issues we are facing today. 
 

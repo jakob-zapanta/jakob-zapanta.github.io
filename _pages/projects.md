@@ -2,10 +2,10 @@
 layout: page
 title: Projects
 permalink: /projects/
-description: Engineering, astrophysics, and 3D printing projects
+description: This are my main engineering and computing projects from the past couple of years.
 nav: true
 nav_order: 3
-display_categories: [coursework, others]
+# display_categories: [coursework, others]
 horizontal: false
 
 social:

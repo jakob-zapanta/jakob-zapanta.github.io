@@ -15,7 +15,7 @@ toc:
 
 ## Manufacturing a gauntlet out of aluminum sheet metal
 
-This project's acronym, short for *"Metal And Textile Exoskeletal Reinforcement Incorporating Aluminum & Leather Sheets,"*  (I'm very proud of that one) is a nod to the class for which this was our group's final project: Materials and Manufacturing.
+This project's acronym, short for *"Metal And Textile Exoskeletal Reinforcement Incorporating Aluminum & Leather Sheets,"* is a nod to the class this was for: Materials and Manufacturing.
 
 
 <div class="row mt-3">
@@ -37,11 +37,12 @@ This project's acronym, short for *"Metal And Textile Exoskeletal Reinforcement 
 ## Initial design
 
 
-Presented with the task of building an artificat of our choosing to showcase the knowledge of manufacturing techniques gained in this course, we decided that this gauntlet would be a great way to display and deepen our profiency in sheet metal working.
 
-Before we could do that though, we needed to design and prototype with same more forgiving mediums. To that end, we used Solidworks to draw up some shapes that we'd want to cut out for various parts of the gauntlet, namely the knuckle plate and finger scales.
+Given the assignment of building an artificat to demonstrate our learning, we chose this gauntlet to showcase our profiency in sheet metal working.
 
-For some slightly higher-fidelity prototyping, we then used the waterjet to cut a few finger scales of different shapes and sizes, to get a sense for how our CAD would actually look and feel.
+We began by using Solidworks to draw shapes that we'd want to cut out for various parts of the gauntlet, namely the knuckle plate and finger scales.
+
+For some higher-fidelity prototyping, we then used a waterjet to cut a few finger scales of different shapes and sizes to see how'd they'd done once bent.
 
 <hr>
 
